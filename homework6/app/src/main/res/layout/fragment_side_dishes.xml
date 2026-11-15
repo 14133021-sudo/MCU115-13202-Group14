@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/tvSideDishesTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Select Side Dishes"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:id="@+id/tvSideDishesHint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="* Please select at least one side dish"
+        android:textSize="14sp"
+        android:textColor="#D32F2F"
+        android:layout_marginBottom="16dp" />
+
+    <LinearLayout
+        android:id="@+id/llSideDishesGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="24dp">
+
+        <CheckBox
+            android:id="@+id/cbFries"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fries"
+            android:textSize="16sp"
+            android:padding="8dp" />
+
+        <CheckBox
+            android:id="@+id/cbSalad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Salad"
+            android:textSize="16sp"
+            android:padding="8dp" />
+
+        <CheckBox
+            android:id="@+id/cbCornCup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Corn Cup"
+            android:textSize="16sp"
+            android:padding="8dp" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnDone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Done"
+        android:textSize="16sp" />
+
+</LinearLayout>
