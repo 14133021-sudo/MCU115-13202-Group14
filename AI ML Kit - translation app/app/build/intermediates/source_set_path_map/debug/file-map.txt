@@ -1,0 +1,33 @@
+com.google.mlkit.samples.nl.translate.app-jetified-savedstate-1.2.0-0 C:\Users\MCU\.gradle\caches\transforms-3\070cb9787a5adaee96de2b44ae7eb574\transformed\jetified-savedstate-1.2.0\res
+com.google.mlkit.samples.nl.translate.app-recyclerview-1.1.0-1 C:\Users\MCU\.gradle\caches\transforms-3\0780361fbfc02d60bbedcf624638433b\transformed\recyclerview-1.1.0\res
+com.google.mlkit.samples.nl.translate.app-appcompat-1.6.1-2 C:\Users\MCU\.gradle\caches\transforms-3\1390ed0e93696117e0bd1340aa2458d6\transformed\appcompat-1.6.1\res
+com.google.mlkit.samples.nl.translate.app-jetified-emoji2-views-helper-1.2.0-3 C:\Users\MCU\.gradle\caches\transforms-3\269d4a321b8b3b15ed1cb151ad66685f\transformed\jetified-emoji2-views-helper-1.2.0\res
+com.google.mlkit.samples.nl.translate.app-jetified-lifecycle-process-2.4.1-4 C:\Users\MCU\.gradle\caches\transforms-3\2ca7f213027657e3dcdf8943bcf8ca12\transformed\jetified-lifecycle-process-2.4.1\res
+com.google.mlkit.samples.nl.translate.app-jetified-lifecycle-viewmodel-savedstate-2.5.1-5 C:\Users\MCU\.gradle\caches\transforms-3\3775a2a012e60caae538234c21900f15\transformed\jetified-lifecycle-viewmodel-savedstate-2.5.1\res
+com.google.mlkit.samples.nl.translate.app-transition-1.2.0-6 C:\Users\MCU\.gradle\caches\transforms-3\3d5a9a4578d2969d4bd4315ff0055d9a\transformed\transition-1.2.0\res
+com.google.mlkit.samples.nl.translate.app-core-1.9.0-7 C:\Users\MCU\.gradle\caches\transforms-3\42386d6b0c6e45421ce0027e546bee31\transformed\core-1.9.0\res
+com.google.mlkit.samples.nl.translate.app-jetified-viewpager2-1.0.0-8 C:\Users\MCU\.gradle\caches\transforms-3\4b3ad8ec29879db50f390fac60e4166e\transformed\jetified-viewpager2-1.0.0\res
+com.google.mlkit.samples.nl.translate.app-jetified-annotation-experimental-1.3.0-9 C:\Users\MCU\.gradle\caches\transforms-3\55ad8ab1556954c38d621789326c4ac1\transformed\jetified-annotation-experimental-1.3.0\res
+com.google.mlkit.samples.nl.translate.app-coordinatorlayout-1.1.0-10 C:\Users\MCU\.gradle\caches\transforms-3\585a83745d6f9e1fac22fc0bb53982d6\transformed\coordinatorlayout-1.1.0\res
+com.google.mlkit.samples.nl.translate.app-jetified-core-ktx-1.9.0-11 C:\Users\MCU\.gradle\caches\transforms-3\6dd07d89ec17002ad84c4f5e21538252\transformed\jetified-core-ktx-1.9.0\res
+com.google.mlkit.samples.nl.translate.app-cardview-1.0.0-12 C:\Users\MCU\.gradle\caches\transforms-3\7192bc092133145dc42fdafeebe5edee\transformed\cardview-1.0.0\res
+com.google.mlkit.samples.nl.translate.app-constraintlayout-2.0.0-13 C:\Users\MCU\.gradle\caches\transforms-3\7408db089c964d5c60a570cd9453934b\transformed\constraintlayout-2.0.0\res
+com.google.mlkit.samples.nl.translate.app-material-1.2.0-14 C:\Users\MCU\.gradle\caches\transforms-3\8f4ebd2c4710c4501dcf85f108e0d211\transformed\material-1.2.0\res
+com.google.mlkit.samples.nl.translate.app-media-1.1.0-15 C:\Users\MCU\.gradle\caches\transforms-3\a0ff1a18ee0c7f1e4ede88da4f05c926\transformed\media-1.1.0\res
+com.google.mlkit.samples.nl.translate.app-jetified-translate-17.0.3-16 C:\Users\MCU\.gradle\caches\transforms-3\a2a37a91213d34e0c2cb8926f7756aef\transformed\jetified-translate-17.0.3\res
+com.google.mlkit.samples.nl.translate.app-jetified-play-services-base-18.5.0-17 C:\Users\MCU\.gradle\caches\transforms-3\afffa9b9934f6e3bc2550d07a3af2201\transformed\jetified-play-services-base-18.5.0\res
+com.google.mlkit.samples.nl.translate.app-jetified-play-services-basement-18.4.0-18 C:\Users\MCU\.gradle\caches\transforms-3\b183b0d3f59bce7e7b110e0c801bcd1e\transformed\jetified-play-services-basement-18.4.0\res
+com.google.mlkit.samples.nl.translate.app-jetified-activity-1.6.0-19 C:\Users\MCU\.gradle\caches\transforms-3\b354b334bf907bb77f183025422a4c65\transformed\jetified-activity-1.6.0\res
+com.google.mlkit.samples.nl.translate.app-jetified-emoji2-1.2.0-20 C:\Users\MCU\.gradle\caches\transforms-3\c4dab8d1a445d82bbdf5c45e5c471e0a\transformed\jetified-emoji2-1.2.0\res
+com.google.mlkit.samples.nl.translate.app-lifecycle-viewmodel-2.5.1-21 C:\Users\MCU\.gradle\caches\transforms-3\c7dcd6b051f12f4dc5a9a13b89732bf5\transformed\lifecycle-viewmodel-2.5.1\res
+com.google.mlkit.samples.nl.translate.app-lifecycle-runtime-2.5.1-22 C:\Users\MCU\.gradle\caches\transforms-3\ca5ecb524c300aa2b7ca36d0ca9f9415\transformed\lifecycle-runtime-2.5.1\res
+com.google.mlkit.samples.nl.translate.app-jetified-startup-runtime-1.1.1-23 C:\Users\MCU\.gradle\caches\transforms-3\ce3e9ac7dc18033e0f3e95d90653e06f\transformed\jetified-startup-runtime-1.1.1\res
+com.google.mlkit.samples.nl.translate.app-lifecycle-livedata-core-2.5.1-24 C:\Users\MCU\.gradle\caches\transforms-3\d48ba24385bf752a8b9f59b0fa45028e\transformed\lifecycle-livedata-core-2.5.1\res
+com.google.mlkit.samples.nl.translate.app-jetified-appcompat-resources-1.6.1-25 C:\Users\MCU\.gradle\caches\transforms-3\eff7e710aa29c6a43a1e81c06f61df29\transformed\jetified-appcompat-resources-1.6.1\res
+com.google.mlkit.samples.nl.translate.app-fragment-1.3.6-26 C:\Users\MCU\.gradle\caches\transforms-3\f857ed6359b5be8e560853431861bafa\transformed\fragment-1.3.6\res
+com.google.mlkit.samples.nl.translate.app-resValues-27 C:\Users\MCU\Downloads\AI ML Kit - translation app\AI ML Kit - translation app\app\build\generated\res\resValues\debug
+com.google.mlkit.samples.nl.translate.app-packageDebugResources-28 C:\Users\MCU\Downloads\AI ML Kit - translation app\AI ML Kit - translation app\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.google.mlkit.samples.nl.translate.app-packageDebugResources-29 C:\Users\MCU\Downloads\AI ML Kit - translation app\AI ML Kit - translation app\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.google.mlkit.samples.nl.translate.app-merged_res-30 C:\Users\MCU\Downloads\AI ML Kit - translation app\AI ML Kit - translation app\app\build\intermediates\merged_res\debug
+com.google.mlkit.samples.nl.translate.app-debug-31 C:\Users\MCU\Downloads\AI ML Kit - translation app\AI ML Kit - translation app\app\src\debug\res
+com.google.mlkit.samples.nl.translate.app-main-32 C:\Users\MCU\Downloads\AI ML Kit - translation app\AI ML Kit - translation app\app\src\main\res

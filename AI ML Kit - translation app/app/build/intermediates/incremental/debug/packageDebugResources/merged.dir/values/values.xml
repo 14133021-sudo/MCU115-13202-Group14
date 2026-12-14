@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorAccent">#D81B60</color>
+    <color name="colorPrimary">#008577</color>
+    <color name="colorPrimaryDark">#00574B</color>
+    <dimen name="activity_horizontal_margin">16dp</dimen>
+    <dimen name="activity_vertical_margin">16dp</dimen>
+    <dimen name="input_box_height">200dp</dimen>
+    <string name="app_name">MLKit-Translate</string>
+    <string name="delete_model">Delete Model</string>
+    <string name="download_model">Download Model</string>
+    <string name="downloaded_models_label">Downloaded models: %1$s</string>
+    <string name="mic_button_desc">Voice input</string>
+    <string name="source_text_hint">Source text</string>
+    <string name="speak_button_desc">Read aloud</string>
+    <string name="speech_input_hint">Speak now…</string>
+    <string name="speech_not_supported">Speech recognition is not supported on this device.</string>
+    <string name="translate_progress">Translating…</string>
+    <string name="translated_text_hint">Translated text</string>
+    <string name="tts_not_supported">Text-to-Speech is not available for this language.</string>
+    <string name="unknown_error">Unknown error occurred.</string>
+    <style name="AppTheme" parent="Theme.MaterialComponents.Light.DarkActionBar">
+    
+    <item name="colorPrimary">@color/colorPrimary</item>
+    <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+    <item name="colorAccent">@color/colorAccent</item>
+  </style>
+    <style name="IconOnlyButton" parent="Widget.MaterialComponents.Button.OutlinedButton">
+    <item name="iconPadding">0dp</item>
+    <item name="iconGravity">textStart</item>
+  </style>
+</resources>

@@ -1,0 +1,3 @@
+rootProject.name = 'mlkit_translate_sample'
+
+include ':app'
